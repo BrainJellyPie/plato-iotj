@@ -1,0 +1,17 @@
+# downloaded data and everything that the code creates
+data/
+cache/
+results/
+figures/
+tables/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# system files
+.DS_Store
+Thumbs.db
